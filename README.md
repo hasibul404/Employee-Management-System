@@ -291,4 +291,4 @@ Suggestions and improvements are welcome.
    ```
 4. Push the branch and open a Pull Request.
 
-No license has been specified for this project yet. Add a `LICENSE` file before presenting the repository as open source or allowing reuse under specific terms.
+
